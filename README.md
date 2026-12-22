@@ -5,9 +5,9 @@ _**### 🌡️ Temperature Converter & Grade Calculator**_
 
 **Technologies:** HTML | CSS | JavaScript
 ---
-🌐 [Live Demo](https://temp-cal-wqad.vercel.app/)
+🌐 ******[Live Demo]****(https://temp-2tlftm6js-hulk-1c4b.vercel.app)**
 
-📁 [View Source Code](https://github.com/ritamsarkar12345-amab/temperature-converter-io)
+📁 [View Source Code](https://github.com/ritamsarkarr12345-arnab/temparature-converter.git)
 ---
 ***Preview****
 <img src="./Temperature-converter-preview.jpeg.png" width="1070"/>
