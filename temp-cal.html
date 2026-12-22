@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temperature & Grade Calculator</title>
+<link rel="stylesheet" href="temp-cal.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Temperature Converter</h1>
+
+<input type="number" id="temp" placeholder="Enter temperature">
+
+<select id="conversion">
+<option value="CtoF">Celsius to Fahrenheit</option>
+<option value="FtoC">Fahrenheit to Celsius</option>
+<option value="CtoK">Celsius to Kelvin</option>
+</select>
+
+<button onclick="convertTemp()">Convert</button>
+<h3 id="tempResult"></h3>
+
+<hr>
+
+<h1>Grade Calculator</h1>
+
+<input type="text" id="student" placeholder="Student Name">
+<input type="number" id="marks" placeholder="Enter marks (out of 100)">
+
+<button onclick="calculateGrade()">Calculate Grade</button>
+
+<h3 id="gradeResult"></h3>
+</div>
+
+<script src="temp-cal.js"></script>
+</body>
+</html>
